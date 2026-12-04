@@ -21,7 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - Updated base image to Debian Trixie Slim
-- Updated qBittorrent to v5.1.2
+- Updated qBittorrent to v5.3.1
 - Improved Docker Compose examples
 - Enhanced README with better structure and navigation
 - Fixed badge URLs for consistency
