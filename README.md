@@ -26,7 +26,7 @@ Docker container which runs the latest [qBittorrent](https://github.com/qbittorr
 
 # Docker Features
 * **Base Image**: Debian Trixie Slim - latest stable Debian release
-* **qBittorrent**: v5.1.2 compiled from source with latest dependencies
+* **qBittorrent**: v5.3.1 compiled from source with latest dependencies
 * **Multi-Architecture**: Supports both AMD64 and ARM64 platforms
 * **Automated Builds**: Built and published via GitHub Actions to GitHub Container Registry
 * **VPN Support**: Selectively enable WireGuard or OpenVPN with automatic configuration
@@ -202,7 +202,7 @@ This image supports multiple architectures:
 - **Multi-platform**: Built for both AMD64 and ARM64 simultaneously
 
 ## Version Information
-- **qBittorrent**: v5.1.2 (compiled from source)
+- **qBittorrent**: v5.3.1 (compiled from source)
 - **Base OS**: Debian Trixie Slim
 - **Build Tools**: CMake, Ninja, Qt6
 - **VPN Support**: OpenVPN, WireGuard
